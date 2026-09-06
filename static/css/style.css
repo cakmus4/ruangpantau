@@ -1,0 +1,64 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #1901f0;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 24px;
+    justify-content: center;
+}
+
+.kartu-ruang {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    padding: 16px;
+    width: 220px;
+    text-align: center;
+    cursor: pointer;
+}
+
+.terbuka {
+    background-color: hsl(151, 93%, 48%);
+}
+
+.detail-tambahan {
+    margin-top: 8px;
+    font-size: 0.9em;
+    color: #444;
+    border-top: 1px solid #eee;
+    padding-top: 8px;
+}
+
+.tersembunyi {
+    display: none;
+}
+
+.suhu {
+    font-size: 1.4em;
+    font-weight: bold;
+    color: #d9534f;
+}
+
+.kelembapan {
+    color: #337ab7;
+}
+
+footer {
+    text-align: center;
+    padding: 12px;
+    color: #666;
+    font-size: 0.85em;
+}
